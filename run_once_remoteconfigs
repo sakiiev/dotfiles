@@ -1,3 +1,0 @@
-#!/usr/bin/sh
-git clone 'git@github.com:sakiiev/nvim.git' "$HOME/.config/nvim"
-git clone 'git@github.com:sakiiev/awesome.git' "$HOME/.config/awesome"

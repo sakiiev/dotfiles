@@ -1,11 +1,18 @@
-autoload -U colors && colors
-setopt PROMPT_SUBST
+export ZSH="$ZDOTDIR/ohmyzsh"
 
-autoload -Uz compinit
-compinit
+ZSH_CUSTOM="$ZDOTDIR/custom"
+ZSH_THEME=""
+DISABLE_LS_COLORS="true"
+ENABLE_CORRECTION="true"
 
-source "$ZDOTDIR/aliases.zsh"
-source "$ZDOTDIR/functions.zsh"
-source "$ZDOTDIR/plugins.zsh"
-source "$ZDOTDIR/history.zsh"
-source "$ZDOTDIR/prompt.zsh"
+plugins=(
+  git
+  fzf
+  extract
+  zoxide
+  zsh-vi-mode
+  zsh-autosuggestions
+  zsh-syntax-highlighting
+)
+
+source "$ZSH/oh-my-zsh.sh"

@@ -1,0 +1,47 @@
+# default options
+display_on=0
+span_image=false
+lock_timeout=300
+fx_list=(dim blur dimblur pixel dimpixel color)
+dim_level=40
+blur_level=1
+pixel_scale=10,1000
+solid_color=282828
+wallpaper_cmd="feh --bg-fill"
+quiet=false
+
+loginbox=282828cc
+loginshadow=1d2021aa
+locktext="Type your password..."
+font="GeistMono Nerd Font Mono"
+ringcolor=d79921ff
+insidecolor=28282866
+separatorcolor=00000000
+ringvercolor=83a598ff
+insidevercolor=45858866
+ringwrongcolor=fb4934ff
+insidewrongcolor=cc241d66
+timecolor=ebdbb2ff
+time_format="%H:%M:%S"
+greetercolor=ebdbb2ff
+layoutcolor=a89984ff
+keyhlcolor=b8bb26ff
+bshlcolor=fe8019ff
+veriftext="Verifying..."
+verifcolor=83a598ff
+wrongtext="Failure!"
+wrongcolor=fb4934ff
+modifcolor=fe8019ff
+bgcolor=282828ff
+
+
+#
+# expert options (change at own risk!)
+#
+
+# i3lockcolor_bin="i3lock-color"      # Manually set command for i3lock-color
+# suspend_command="loginctl suspend" # Manually change action e.g. hibernate/suspend-command
+
+# i3lock-color - custom arguments
+# lockargs=() 						  # overwriting default "(-n)"
+# lockargs+=(--ignore-empty-password) # appending new argument

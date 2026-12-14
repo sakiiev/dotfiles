@@ -1,4 +1,8 @@
 #!/bin/sh
+[ -f "$HOME/.env" ] && . "$HOME/.env"
+
 xkbcomp -I$HOME/.config/xkb ~/.config/xkb/keymap $DISPLAY
 xrandr --output DisplayPort-0 --mode 1920x1080 --rate 180.00
 xset s off -dpms
+
+dbus-update-activation-environment DISPLAY XAUTHORITY XDG_CURRENT_DESKTOP XDG_DATA_DIRS GTK_THEME QT_QPA_PLATFORMTHEME QT_STYLE_OVERRIDE
